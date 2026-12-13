@@ -340,6 +340,61 @@ body.hide-answers .guide {
   }
 }
 
+@media (max-width: 560px) {
+  .exam-hero {
+    padding: 38px 0 26px;
+  }
+  .exam-hero p {
+    font-size: 1rem;
+  }
+  .disclaimer {
+    padding: 16px 18px;
+  }
+  .exam-toolbar {
+    margin: 28px 0 18px;
+    padding-top: 20px;
+  }
+  .exam-toolbar .btn {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+  .exam-toolbar .chip {
+    flex: 1 1 100%;
+    justify-content: center;
+    text-align: center;
+  }
+  .exam-q__head {
+    padding: 14px 16px;
+    gap: 8px;
+  }
+  .exam-q__title {
+    display: block;
+    margin-left: 0;
+    margin-top: 2px;
+  }
+  .marks-badge {
+    padding: 3px 10px;
+  }
+  .exam-q__body {
+    padding: 16px;
+  }
+  .marks-table {
+    font-size: 0.85rem;
+  }
+  .marks-table th,
+  .marks-table td {
+    padding: 9px 12px;
+  }
+  .answer-key {
+    padding: 10px 12px;
+    font-size: 0.8rem;
+    word-break: break-word;
+  }
+  .guide {
+    padding: 14px 16px;
+  }
+}
+
 @media print {
   .exam-toolbar,
   .disclaimer a {

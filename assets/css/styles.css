@@ -61,6 +61,13 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
 }
 
 body {
@@ -152,13 +159,18 @@ code {
   letter-spacing: -0.02em;
   color: var(--text);
   white-space: nowrap;
+  min-width: 0;
 }
 .brand:hover {
   text-decoration: none;
 }
+.brand > span:not(.brand__mark) {
+  min-width: 0;
+}
 .brand__mark {
   width: 30px;
   height: 30px;
+  flex-shrink: 0;
   border-radius: 8px;
   background: var(--accent);
   color: #fff;
@@ -168,7 +180,10 @@ code {
   font-weight: 800;
 }
 .brand__name {
+  display: block;
   font-size: 0.98rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .brand__sub {
   color: var(--text-faint);
@@ -372,7 +387,7 @@ main {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
   gap: 18px;
 }
 
@@ -524,6 +539,9 @@ main {
   margin-bottom: 32px;
   padding-bottom: 28px;
   border-bottom: 1px solid var(--border);
+}
+.lesson__main {
+  min-width: 0;
 }
 .lesson__meta {
   display: flex;
@@ -880,9 +898,35 @@ pre code {
 
 /* ---------- Responsive ---------- */
 
+@media (max-width: 1000px) {
+  .topbar__inner {
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    padding: 10px 20px;
+  }
+  .topbar__spacer {
+    display: none;
+  }
+  .brand {
+    flex: 1 1 auto;
+  }
+  .topbar__progress {
+    flex-shrink: 0;
+  }
+  .topnav {
+    order: 3;
+    width: 100%;
+    margin: 0 -4px;
+    padding-bottom: 2px;
+  }
+  .topnav__link {
+    padding: 7px 10px;
+  }
+}
+
 @media (max-width: 860px) {
   .lesson {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 24px;
   }
   .lesson__side {
@@ -891,17 +935,69 @@ pre code {
   .stats {
     grid-template-columns: repeat(2, 1fr);
   }
+  .hero {
+    padding: 56px 0 36px;
+  }
+}
+
+@media (max-width: 640px) {
+  .container,
+  .topbar__inner {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .hero {
+    padding: 40px 0 30px;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .section-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    margin: 40px 0 18px;
+  }
+  .lesson {
+    padding-top: 28px;
+  }
+  .prose h2 {
+    margin-top: 34px;
+    scroll-margin-top: 120px;
+  }
+  pre {
+    padding: 16px;
+    font-size: 0.8rem;
+  }
+  .q {
+    padding: 16px;
+  }
+  .opt {
+    padding: 10px 12px;
+  }
+  .goals {
+    padding: 16px 18px;
+  }
+  .callout {
+    padding: 14px 16px;
+  }
+  .footer__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
 }
 
 @media (max-width: 560px) {
   .brand__sub {
     display: none;
   }
-  .topbar__progress span {
-    display: none;
+  .brand__mark {
+    width: 28px;
+    height: 28px;
   }
-  .hero {
-    padding: 48px 0 32px;
+  .topbar__progress {
+    display: none;
   }
   .lesson-nav a {
     max-width: 100%;
@@ -911,6 +1007,35 @@ pre code {
   }
   .lesson-nav .next {
     text-align: left;
+  }
+  .result {
+    gap: 16px;
+    padding: 20px;
+  }
+  .toast {
+    max-width: calc(100vw - 32px);
+    text-align: center;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero h1 {
+    font-size: 1.75rem;
+  }
+  .lesson__head h1 {
+    font-size: 1.5rem;
+  }
+  .stats {
+    grid-template-columns: 1fr;
+  }
+  .stat {
+    padding: 14px 16px;
+  }
+  .brand__name {
+    font-size: 0.9rem;
+  }
+  .topnav__link {
+    font-size: 0.82rem;
   }
 }
 
