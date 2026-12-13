@@ -1,16 +1,14 @@
 /* ==========================================================================
-   BIT 2323 — Application Programming II (2019) — model answer guide
+   Study Guide - Application Programming II - model answer guide
    Reconstructed from the paper's described topic scope. See DISCLAIMER in
-   bit2323.html. Blocks: {type:'p'|'list'|'code'|'note'|'key'}
+   study.html. Blocks: {type:'p'|'list'|'code'|'note'|'key'}
    ========================================================================== */
 
 var BIT_PAPER = {
   meta: {
-    code: "BIT 2323",
+    code: "Study Guide",
     title: "Application Programming II",
-    session: "Year III · Semester II · 2019",
-    programme: "Bachelor of Science in Information Technology",
-    duration: "3 Hours",
+    session: "",
     instructions: [
       "Answer ONE compulsory question and ANY TWO of the other questions.",
       "All questions carry equal weighting within their section.",
@@ -698,7 +696,7 @@ int result = maths.Add(3, 4);   // 7`,
 var BIT_SOURCES = [
   {
     label:
-      "Scribd — BIT 2323 Application Programming II, Year III Semester II 2019",
+      "Scribd - Application Programming II (past paper reference)",
     url: "https://www.scribd.com/document/1075612242/BIT-2323-Application-Programming-II-Year-III-Semester-II-2019",
   },
   {

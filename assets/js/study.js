@@ -1,5 +1,5 @@
 /* ==========================================================================
-   BIT 2323 — Exam model answer guide: rendering + interactions
+   Study guide: rendering + interactions
    ========================================================================== */
 
 (function () {

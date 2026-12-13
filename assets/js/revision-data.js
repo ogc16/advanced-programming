@@ -1,15 +1,15 @@
 /* ==========================================================================
-   CIT 3252 — Application Programming (Supplementary/Special Exam)
-   Meru University of Science and Technology — publicly published past paper.
+   Past Paper - Application Programming
+   Publicly published past paper.
    Full model answers. Blocks: {type:'p'|'list'|'code'|'note'|'key'}
    ========================================================================== */
 
 var EXAM_PAPER = {
   meta: {
-    code: "CIT 3252",
+    code: "Past Paper",
     title: "Application Programming",
     session:
-      "Meru University of Science and Technology · Supplementary / Special Examination · 2 Hours",
+      "",
     instructions: [
       "Answer Question 1 (compulsory) and ANY OTHER TWO questions.",
       "Time allowed: 2 hours.",
@@ -666,12 +666,11 @@ CREATE TABLE FeePayment (
 var EXAM_SOURCES = [
   {
     label:
-      "CIT 3252 Application Programming — Meru University of Science and Technology (public past paper, PDF)",
+      "Application Programming - Public past paper (PDF)",
     url: "https://exampapers.must.ac.ke/wp-content/uploads/2023/03/CIT-3252-APPLICATION-PROGRAMMING.pdf",
   },
   {
     label:
-      "Original (paywalled) BIT 2323 document referenced by the user — Scribd",
     url: "https://www.scribd.com/document/1075612242/BIT-2323-Application-Programming-II-Year-III-Semester-II-2019",
   },
 ];
