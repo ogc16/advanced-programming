@@ -665,12 +665,7 @@ CREATE TABLE FeePayment (
 
 var EXAM_SOURCES = [
   {
-    label:
-      "Application Programming - Public past paper (PDF)",
+    label: "Application Programming - Public past paper (PDF)",
     url: "https://exampapers.must.ac.ke/wp-content/uploads/2023/03/CIT-3252-APPLICATION-PROGRAMMING.pdf",
-  },
-  {
-    label:
-    url: "https://www.scribd.com/document/1075612242/BIT-2323-Application-Programming-II-Year-III-Semester-II-2019",
   },
 ];
