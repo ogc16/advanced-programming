@@ -1,5 +1,5 @@
 /* ==========================================================================
-   C# Interview Prep — page logic
+   C# Interview Prep -- page logic
    Tabs, filtering, Q&A accordion, random question, programs, copy-to-clipboard
    ========================================================================== */
 

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Application Programming II — app logic
+   Application Programming II -- app logic
    Hash routing, lesson rendering, quiz engine, progress tracking
    ========================================================================== */
 
@@ -27,7 +27,7 @@
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(p));
     } catch (e) {
-      /* storage unavailable — ignore */
+      /* storage unavailable -- ignore */
     }
   }
 
@@ -501,9 +501,9 @@
     var body = el("div", "result__body");
     var verdict = pass
       ? pct === 100
-        ? "Perfect score — excellent work."
-        : "Nice work — you passed this lesson."
-      : "Keep going — review the explanations and try again.";
+        ? "Perfect score -- excellent work."
+        : "Nice work -- you passed this lesson."
+      : "Keep going -- review the explanations and try again.";
     body.append(el("p", null, verdict));
     body.append(
       el(

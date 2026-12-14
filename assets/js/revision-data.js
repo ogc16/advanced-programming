@@ -21,7 +21,7 @@ var EXAM_PAPER = {
     /* ================================================================== */
     {
       id: "A",
-      title: "Section A — Compulsory",
+      title: "Section A -- Compulsory",
       intro: "Question 1 is compulsory. Answer ALL parts.",
       questions: [
         {
@@ -41,17 +41,17 @@ var EXAM_PAPER = {
                 {
                   type: "list",
                   items: [
-                    "Requirements gathering and analysis — interview users, study the current system, and document functional and non-functional requirements.",
-                    "Design — produce the software architecture, database schema, user-interface designs and class models.",
-                    "Implementation (coding) — write the program in the chosen language (e.g. C#.NET) following the design.",
-                    "Testing — verify each unit, then integration, system and user-acceptance testing to find and fix defects.",
-                    "Deployment — install the application and migrate data into the production environment.",
-                    "Maintenance — correct faults, adapt to change and enhance the system after release.",
+                    "Requirements gathering and analysis -- interview users, study the current system, and document functional and non-functional requirements.",
+                    "Design -- produce the software architecture, database schema, user-interface designs and class models.",
+                    "Implementation (coding) -- write the program in the chosen language (e.g. C#.NET) following the design.",
+                    "Testing -- verify each unit, then integration, system and user-acceptance testing to find and fix defects.",
+                    "Deployment -- install the application and migrate data into the production environment.",
+                    "Maintenance -- correct faults, adapt to change and enhance the system after release.",
                   ],
                 },
                 {
                   type: "note",
-                  text: "Strong answers mention that the phases are iterative — testing may send you back to design or requirements — and name a model such as the waterfall or incremental/agile approach.",
+                  text: "Strong answers mention that the phases are iterative -- testing may send you back to design or requirements -- and name a model such as the waterfall or incremental/agile approach.",
                 },
               ],
             },
@@ -95,9 +95,9 @@ this.Controls.Add(strip);          // add the toolbar to the form`,
                 {
                   type: "list",
                   items: [
-                    "Class — a blueprint or template that defines the fields (data) and methods (behaviour) common to a set of objects. It does not itself occupy memory for data until an object is created.",
-                    "Object — a concrete instance of a class created at run time with the new keyword. Each object has its own copy of the instance data.",
-                    "Control — a reusable visual component on a Windows Form (e.g. Button, TextBox, Label). A control is itself an object; every control class ultimately derives from System.Windows.Forms.Control.",
+                    "Class -- a blueprint or template that defines the fields (data) and methods (behaviour) common to a set of objects. It does not itself occupy memory for data until an object is created.",
+                    "Object -- a concrete instance of a class created at run time with the new keyword. Each object has its own copy of the instance data.",
+                    "Control -- a reusable visual component on a Windows Form (e.g. Button, TextBox, Label). A control is itself an object; every control class ultimately derives from System.Windows.Forms.Control.",
                   ],
                 },
                 {
@@ -110,12 +110,12 @@ public class Student
     public void Display() => Console.WriteLine(Name + ": " + Marks);
 }
 
-// Object — an instance of the class
+// Object -- an instance of the class
 Student s = new Student();
 s.Name = "Amina";
 s.Display();
 
-// Control — an object of a GUI class
+// Control -- an object of a GUI class
 Button btn = new Button();
 btn.Text = "Click me";`,
                 },
@@ -130,9 +130,9 @@ btn.Text = "Click me";`,
                 {
                   type: "list",
                   items: [
-                    "Presentation tier (user interface) — cinema entry form, venue/takings entry form, reports/query screens; three elements: (1) Cinema registration form, (2) Venue/takings input form, (3) Reports viewer.",
-                    "Business logic tier — classes and rules that model the domain and enforce constraints; three elements: (1) Cinema class (name, capacity, employees, location, manager), (2) Venue class (start date, end date, takings, attendance), (3) Film/Takings calculator service methods.",
-                    "Data access / data tier — the database and the code that talks to it; three elements: (1) CinemaDB (tables Cinema, Film, Venue, VenueFilm), (2) ADO.NET data-access classes (Connection, DataAdapter), (3) Stored procedures / queries for takings and attendance.",
+                    "Presentation tier (user interface) -- cinema entry form, venue/takings entry form, reports/query screens; three elements: (1) Cinema registration form, (2) Venue/takings input form, (3) Reports viewer.",
+                    "Business logic tier -- classes and rules that model the domain and enforce constraints; three elements: (1) Cinema class (name, capacity, employees, location, manager), (2) Venue class (start date, end date, takings, attendance), (3) Film/Takings calculator service methods.",
+                    "Data access / data tier -- the database and the code that talks to it; three elements: (1) CinemaDB (tables Cinema, Film, Venue, VenueFilm), (2) ADO.NET data-access classes (Connection, DataAdapter), (3) Stored procedures / queries for takings and attendance.",
                   ],
                 },
                 {
@@ -154,11 +154,11 @@ btn.Text = "Click me";`,
                 {
                   type: "list",
                   items: [
-                    "Connection — establishes the session with the data source (SqlConnection for SQL Server, OleDbConnection for Access).",
-                    "Command — carries a SQL statement or stored procedure (SELECT/INSERT/UPDATE).",
-                    "DataAdapter — bridges the data source and the DataSet; Fill() loads data and Update() writes changes back.",
-                    "DataSet / DataTable — an in-memory, disconnected copy of the data that binds to form controls.",
-                    "CommandBuilder (optional) — auto-generates the INSERT/UPDATE/DELETE commands needed for updates.",
+                    "Connection -- establishes the session with the data source (SqlConnection for SQL Server, OleDbConnection for Access).",
+                    "Command -- carries a SQL statement or stored procedure (SELECT/INSERT/UPDATE).",
+                    "DataAdapter -- bridges the data source and the DataSet; Fill() loads data and Update() writes changes back.",
+                    "DataSet / DataTable -- an in-memory, disconnected copy of the data that binds to form controls.",
+                    "CommandBuilder (optional) -- auto-generates the INSERT/UPDATE/DELETE commands needed for updates.",
                   ],
                 },
                 {
@@ -202,7 +202,7 @@ using (SqlConnection conn = new SqlConnection(connStr))
     /* ================================================================== */
     {
       id: "B",
-      title: "Section B — Answer ANY TWO",
+      title: "Section B -- Answer ANY TWO",
       intro: "Answer any TWO of Questions 2, 3, 4 and 5.",
       questions: [
         /* --------------------------- Question 2 ------------------------- */
@@ -220,9 +220,9 @@ using (SqlConnection conn = new SqlConnection(connStr))
                 {
                   type: "list",
                   items: [
-                    "Presence (required-field) validation — the field must not be empty.",
-                    "Range / type validation — the value must be numeric and within limits.",
-                    "Format validation — the value must match a pattern, e.g. a valid email address.",
+                    "Presence (required-field) validation -- the field must not be empty.",
+                    "Range / type validation -- the value must be numeric and within limits.",
+                    "Format validation -- the value must match a pattern, e.g. a valid email address.",
                   ],
                 },
                 {
@@ -300,12 +300,12 @@ End Class`,
                 {
                   type: "list",
                   items: [
-                    "Integration complexity — components from different vendors may not fit together cleanly, requiring adapters or glue code.",
-                    "Versioning and compatibility — upgrading one component can break others (DLL hell); interfaces must remain stable.",
-                    "Performance overhead — the extra layers and inter-process/remote calls that components introduce can slow the system.",
-                    "Security — third-party components may contain vulnerabilities you do not control, and trust boundaries multiply.",
-                    "Testing and debugging — defects may originate inside a component you did not write and cannot easily inspect.",
-                    "Dependency management and distribution — tracking and deploying all required components and their versions is error-prone.",
+                    "Integration complexity -- components from different vendors may not fit together cleanly, requiring adapters or glue code.",
+                    "Versioning and compatibility -- upgrading one component can break others (DLL hell); interfaces must remain stable.",
+                    "Performance overhead -- the extra layers and inter-process/remote calls that components introduce can slow the system.",
+                    "Security -- third-party components may contain vulnerabilities you do not control, and trust boundaries multiply.",
+                    "Testing and debugging -- defects may originate inside a component you did not write and cannot easily inspect.",
+                    "Dependency management and distribution -- tracking and deploying all required components and their versions is error-prone.",
                   ],
                 },
               ],
@@ -332,9 +332,9 @@ End Class`,
                 {
                   type: "list",
                   items: [
-                    "Usability — how easily and efficiently users can learn and operate the software; measured by learnability, efficiency and user satisfaction.",
-                    "Reliability — the ability of the system to perform its required functions without failure over time; related to availability and fault tolerance.",
-                    "Maintainability — how easily the software can be modified to fix defects or add features; depends on modularity, readability and documentation.",
+                    "Usability -- how easily and efficiently users can learn and operate the software; measured by learnability, efficiency and user satisfaction.",
+                    "Reliability -- the ability of the system to perform its required functions without failure over time; related to availability and fault tolerance.",
+                    "Maintainability -- how easily the software can be modified to fix defects or add features; depends on modularity, readability and documentation.",
                     "(Other acceptable attributes: performance/efficiency, portability, security, scalability, testability.)",
                   ],
                 },
@@ -405,7 +405,7 @@ dataGridView1.DataSource = ds.Tables["Student"];`,
                 },
                 {
                   type: "note",
-                  text: "AverageMarks is declared as double so decimal averages are stored correctly — using int would truncate them.",
+                  text: "AverageMarks is declared as double so decimal averages are stored correctly -- using int would truncate them.",
                 },
               ],
             },
@@ -432,7 +432,7 @@ dataGridView1.DataSource = ds.Tables["Student"];`,
               answer: [
                 {
                   type: "p",
-                  text: "A DataReader (e.g. SqlDataReader, OleDbDataReader) provides a forward-only, read-only stream of rows from a connected data source — fast and memory-light because it does not load everything at once.",
+                  text: "A DataReader (e.g. SqlDataReader, OleDbDataReader) provides a forward-only, read-only stream of rows from a connected data source -- fast and memory-light because it does not load everything at once.",
                 },
                 {
                   type: "list",
@@ -469,16 +469,16 @@ using (SqlCommand cmd = new SqlCommand("SELECT Name, Marks FROM student", conn))
                 {
                   type: "list",
                   items: [
-                    "ADODC is a visual, wizard-driven control dragged onto a form; you set properties and bind controls, writing little or no code — quick for simple, single-form applications.",
-                    "ADO/ADO.NET code creates Connection, Command, DataAdapter and DataSet objects programmatically — more code, but full control over queries, parameters and error handling.",
+                    "ADODC is a visual, wizard-driven control dragged onto a form; you set properties and bind controls, writing little or no code -- quick for simple, single-form applications.",
+                    "ADO/ADO.NET code creates Connection, Command, DataAdapter and DataSet objects programmatically -- more code, but full control over queries, parameters and error handling.",
                     "ADODC keeps the connection open and is tied to a designer; code-based access supports the disconnected model and scales to multi-tier applications.",
                   ],
                 },
                 {
                   type: "list",
                   items: [
-                    "Advantage 1 — Greater control and flexibility: you can customise every connection, command, transaction and error-handling path.",
-                    "Advantage 2 — Better maintainability, reuse and scalability: data-access code can be packaged in reusable classes/layers rather than tied to a form designer, and it is easier to test and version.",
+                    "Advantage 1 -- Greater control and flexibility: you can customise every connection, command, transaction and error-handling path.",
+                    "Advantage 2 -- Better maintainability, reuse and scalability: data-access code can be packaged in reusable classes/layers rather than tied to a form designer, and it is easier to test and version.",
                   ],
                 },
               ],
@@ -551,7 +551,7 @@ class Program
               answer: [
                 {
                   type: "p",
-                  text: "Polymorphism — 'one interface, many forms' — is achieved in two ways: compile-time (method overloading, resolved by the compiler) and run-time (method overriding with virtual/override, resolved by dynamic dispatch).",
+                  text: "Polymorphism -- 'one interface, many forms' -- is achieved in two ways: compile-time (method overloading, resolved by the compiler) and run-time (method overriding with virtual/override, resolved by dynamic dispatch).",
                 },
                 {
                   type: "code",
@@ -594,11 +594,11 @@ Console.WriteLine(s.Area());   // Circle.Area runs at run time`,
                 {
                   type: "list",
                   items: [
-                    "Connection (SqlConnection/OleDbConnection) — opens and manages the session link to the data source; must be opened before commands run and closed/disposed afterwards.",
-                    "Command (SqlCommand) — holds and executes a SQL statement or stored procedure against the connection; supports parameters to prevent SQL injection, and ExecuteReader/ExecuteNonQuery/ExecuteScalar.",
-                    "DataAdapter (SqlDataAdapter) — bridges the disconnected DataSet and the data source; Fill() loads data and Update() writes inserts, updates and deletes back.",
-                    "DataReader (SqlDataReader) — provides a fast, forward-only, read-only stream of rows for connected, read-heavy scenarios.",
-                    "DataSet / DataTable — an in-memory, disconnected representation of data that can hold multiple tables and relations and be bound to controls.",
+                    "Connection (SqlConnection/OleDbConnection) -- opens and manages the session link to the data source; must be opened before commands run and closed/disposed afterwards.",
+                    "Command (SqlCommand) -- holds and executes a SQL statement or stored procedure against the connection; supports parameters to prevent SQL injection, and ExecuteReader/ExecuteNonQuery/ExecuteScalar.",
+                    "DataAdapter (SqlDataAdapter) -- bridges the disconnected DataSet and the data source; Fill() loads data and Update() writes inserts, updates and deletes back.",
+                    "DataReader (SqlDataReader) -- provides a fast, forward-only, read-only stream of rows for connected, read-heavy scenarios.",
+                    "DataSet / DataTable -- an in-memory, disconnected representation of data that can hold multiple tables and relations and be bound to controls.",
                   ],
                 },
               ],
@@ -611,7 +611,7 @@ Console.WriteLine(s.Area());   // Circle.Area runs at run time`,
               answer: [
                 {
                   type: "note",
-                  text: "The table image in the original paper is partly ambiguous in the scan. A sensible relational interpretation of the four tables (Course, Student, Fees, Fee Payment) is used below — state your assumption in an exam if the diagram is unclear.",
+                  text: "The table image in the original paper is partly ambiguous in the scan. A sensible relational interpretation of the four tables (Course, Student, Fees, Fee Payment) is used below -- state your assumption in an exam if the diagram is unclear.",
                 },
                 {
                   type: "code",

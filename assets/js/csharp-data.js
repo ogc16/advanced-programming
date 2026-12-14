@@ -1,5 +1,5 @@
 /* ==========================================================================
-   C# Interview Prep — content + logic
+   C# Interview Prep -- content + logic
    ========================================================================== */
 
 /* ------------------------------------------------------------------ Q & A */
@@ -121,12 +121,12 @@ string result = sb.ToString();`,
     answer: [
       {
         type: "p",
-        text: "var is implicitly typed local variable declaration: the compiler infers the type from the right-hand side at compile time. It is still statically typed — var is not dynamic and has no runtime cost.",
+        text: "var is implicitly typed local variable declaration: the compiler infers the type from the right-hand side at compile time. It is still statically typed -- var is not dynamic and has no runtime cost.",
       },
       {
         type: "code",
         text: `var list = new List<int>();  // compiler sees List<int>
-// list = "text";            // compile error — still strongly typed
+// list = "text";            // compile error -- still strongly typed
 
 dynamic d = 1;               // dynamic is resolved at runtime
 d = "now a string";          // allowed, but loses compile-time safety`,
@@ -168,10 +168,10 @@ using var writer = new StreamWriter("out.txt");`,
       {
         type: "list",
         items: [
-          "Encapsulation — access modifiers (private, public, protected, internal) hide state and exposes controlled properties.",
-          "Inheritance — the : base syntax lets a class derive from another (single inheritance).",
-          "Polymorphism — virtual/override for runtime dispatch, and overloading for compile-time.",
-          "Abstraction — abstract classes and interfaces define contracts without full implementation.",
+          "Encapsulation -- access modifiers (private, public, protected, internal) hide state and exposes controlled properties.",
+          "Inheritance -- the : base syntax lets a class derive from another (single inheritance).",
+          "Polymorphism -- virtual/override for runtime dispatch, and overloading for compile-time.",
+          "Abstraction -- abstract classes and interfaces define contracts without full implementation.",
         ],
       },
     ],
@@ -191,7 +191,7 @@ using var writer = new StreamWriter("out.txt");`,
         items: [
           "A class can inherit from only one base class but can implement many interfaces.",
           "Abstract classes may have fields, constructors and protected members; interfaces (before C# 8) could not.",
-          "Since C# 8, interfaces can declare default method implementations, blurring the line — but they still cannot hold instance state.",
+          "Since C# 8, interfaces can declare default method implementations, blurring the line -- but they still cannot hold instance state.",
         ],
       },
     ],
@@ -339,8 +339,8 @@ Console.WriteLine(b1.X);  // 9  (same reference)`,
       {
         type: "code",
         text: `int n = 42;
-object o = n;      // boxing   — heap allocation
-int m = (int)o;    // unboxing — explicit cast required
+object o = n;      // boxing   -- heap allocation
+int m = (int)o;    // unboxing -- explicit cast required
 
 // Prefer generics to avoid boxing:
 var list = new List<int>();   // no boxing
@@ -359,7 +359,7 @@ var list = new List<int>();   // no boxing
         items: [
           "When the type is small (roughly 16 bytes or less), immutable and represents a single value.",
           "When you create many instances and want to avoid heap allocations.",
-          "Avoid large structs — copying them is expensive. Avoid mutable structs — they cause subtle bugs.",
+          "Avoid large structs -- copying them is expensive. Avoid mutable structs -- they cause subtle bugs.",
         ],
       },
     ],
@@ -391,7 +391,7 @@ bool ok = int.TryParse("123", out int n); // n = 123`,
   {
     cat: "Value & Reference Types",
     level: "basic",
-    q: "string is a reference type — why does it sometimes behave like a value type?",
+    q: "string is a reference type -- why does it sometimes behave like a value type?",
     tags: ["string", "immutable"],
     answer: [
       {
@@ -435,12 +435,12 @@ string nonNull = "x";           // compiler warns on possible null`,
       {
         type: "list",
         items: [
-          "T[] array — fixed size, fastest indexed access.",
-          "List<T> — resizable, ordered, indexed.",
-          "Dictionary<TKey,TValue> — key/value lookup, very fast.",
-          "HashSet<T> — unique elements, fast membership tests.",
-          "Queue<T> / Stack<T> — FIFO / LIFO.",
-          "SortedDictionary / SortedSet — kept in sorted order.",
+          "T[] array -- fixed size, fastest indexed access.",
+          "List<T> -- resizable, ordered, indexed.",
+          "Dictionary<TKey,TValue> -- key/value lookup, very fast.",
+          "HashSet<T> -- unique elements, fast membership tests.",
+          "Queue<T> / Stack<T> -- FIFO / LIFO.",
+          "SortedDictionary / SortedSet -- kept in sorted order.",
         ],
       },
     ],
@@ -465,7 +465,7 @@ string nonNull = "x";           // compiler warns on possible null`,
     answer: [
       {
         type: "p",
-        text: "Language Integrated Query (LINQ) is a set of extension methods and query syntax for querying any IEnumerable<T> — in-memory collections, databases (via EF Core) or XML — using a uniform syntax.",
+        text: "Language Integrated Query (LINQ) is a set of extension methods and query syntax for querying any IEnumerable<T> -- in-memory collections, databases (via EF Core) or XML -- using a uniform syntax.",
       },
       {
         type: "code",
@@ -517,7 +517,7 @@ foreach (var n in query)             // runs now: 2, 3, 4
         items: [
           "IEnumerable<T> executes queries in memory (LINQ to Objects).",
           "IQueryable<T> builds an expression tree that a provider translates to another language, e.g. SQL, so filtering happens at the data source.",
-          "Using IEnumerable on a database set can pull all rows into memory before filtering — a common performance bug.",
+          "Using IEnumerable on a database set can pull all rows into memory before filtering -- a common performance bug.",
         ],
       },
     ],
@@ -530,7 +530,7 @@ foreach (var n in query)             // runs now: 2, 3, 4
     answer: [
       {
         type: "p",
-        text: "Dictionary<TKey,TValue> is the modern, generic, type-safe choice. Hashtable is the older non-generic collection that stores object and causes boxing — prefer Dictionary unless you must target legacy APIs.",
+        text: "Dictionary<TKey,TValue> is the modern, generic, type-safe choice. Hashtable is the older non-generic collection that stores object and causes boxing -- prefer Dictionary unless you must target legacy APIs.",
       },
     ],
   },
@@ -544,7 +544,7 @@ foreach (var n in query)             // runs now: 2, 3, 4
     answer: [
       {
         type: "p",
-        text: "async marks a method that can suspend. await releases the current thread while an asynchronous operation runs and resumes the method when it completes. It does not create a thread by itself — it frees one while waiting, which is ideal for I/O-bound work.",
+        text: "async marks a method that can suspend. await releases the current thread while an asynchronous operation runs and resumes the method when it completes. It does not create a thread by itself -- it frees one while waiting, which is ideal for I/O-bound work.",
       },
       {
         type: "code",
@@ -566,7 +566,7 @@ foreach (var n in query)             // runs now: 2, 3, 4
       {
         type: "list",
         items: [
-          "Thread is a low-level OS thread you manage directly — expensive to create.",
+          "Thread is a low-level OS thread you manage directly -- expensive to create.",
           "Task represents an asynchronous operation and is usually scheduled on the thread pool.",
           "Task supports composition (await, WhenAll, continuations, cancellation) and is the recommended abstraction.",
         ],
@@ -602,7 +602,7 @@ async void Button_Click(object s, EventArgs e)        // event handlers only
     answer: [
       {
         type: "p",
-        text: "On a UI or classic ASP.NET context, awaiting captures the current SynchronizationContext. If you block the thread with .Result or .Wait(), the continuation tries to resume on that same blocked thread — a deadlock. The fix is to be async all the way, or use ConfigureAwait(false) in library code.",
+        text: "On a UI or classic ASP.NET context, awaiting captures the current SynchronizationContext. If you block the thread with .Result or .Wait(), the continuation tries to resume on that same blocked thread -- a deadlock. The fix is to be async all the way, or use ConfigureAwait(false) in library code.",
       },
       {
         type: "code",
@@ -641,11 +641,11 @@ var data3 = await GetDataAsync().ConfigureAwait(false);`,
       },
       {
         type: "code",
-        text: `// Sequential — slow
+        text: `// Sequential -- slow
 var a = await GetAAsync();
 var b = await GetBAsync();
 
-// Concurrent — both start together
+// Concurrent -- both start together
 var taskA = GetAAsync();
 var taskB = GetBAsync();
 await Task.WhenAll(taskA, taskB);
@@ -734,7 +734,7 @@ finally
         items: [
           "Name it with an Exception suffix, e.g. InsufficientFundsException.",
           "Provide the standard constructors (message, inner exception).",
-          "Use built-in exceptions (ArgumentException, InvalidOperationException) when they already convey the meaning — do not reinvent them.",
+          "Use built-in exceptions (ArgumentException, InvalidOperationException) when they already convey the meaning -- do not reinvent them.",
         ],
       },
       {
@@ -757,14 +757,14 @@ throw new InsufficientFundsException("Balance too low");`,
     answer: [
       {
         type: "p",
-        text: "The GC automatically reclaims memory for objects that are no longer reachable. It uses a generational model (Gen 0, 1, 2) with a large object heap. It does not handle unmanaged resources — those need IDisposable/finalizers.",
+        text: "The GC automatically reclaims memory for objects that are no longer reachable. It uses a generational model (Gen 0, 1, 2) with a large object heap. It does not handle unmanaged resources -- those need IDisposable/finalizers.",
       },
       {
         type: "list",
         items: [
-          "Gen 0 — short-lived objects, collected most often.",
-          "Gen 1 — a buffer between short and long lived.",
-          "Gen 2 — long-lived objects, collected rarely.",
+          "Gen 0 -- short-lived objects, collected most often.",
+          "Gen 1 -- a buffer between short and long lived.",
+          "Gen 2 -- long-lived objects, collected rarely.",
           "GC.Collect() forces a collection but should almost never be called manually.",
         ],
       },

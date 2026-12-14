@@ -20,7 +20,7 @@ var BIT_PAPER = {
     /* ================================================================== */
     {
       id: "A",
-      title: "Section A — Compulsory",
+      title: "Section A -- Compulsory",
       intro: "Attempt ALL parts of Question 1.",
       questions: [
         {
@@ -41,12 +41,12 @@ var BIT_PAPER = {
                 {
                   type: "list",
                   items: [
-                    "Common Language Runtime (CLR) — executes programs, provides memory management (garbage collection), type safety, exception handling and just-in-time compilation.",
-                    "Framework Class Library (FCL) / Base Class Library (BCL) — a large reusable library of types (System.*, collections, I/O, UI, networking).",
-                    "Common Type System (CTS) — defines how types are declared, used and managed so all .NET languages share one type model.",
-                    "Common Language Specification (CLS) — the subset of the CTS that all .NET languages agree to support, enabling cross-language use.",
-                    "Assemblies — the deployment unit (.exe/.dll) containing IL, metadata and a manifest.",
-                    "Microsoft Intermediate Language (MSIL/CIL) — the language-neutral instruction set all .NET compilers target.",
+                    "Common Language Runtime (CLR) -- executes programs, provides memory management (garbage collection), type safety, exception handling and just-in-time compilation.",
+                    "Framework Class Library (FCL) / Base Class Library (BCL) -- a large reusable library of types (System.*, collections, I/O, UI, networking).",
+                    "Common Type System (CTS) -- defines how types are declared, used and managed so all .NET languages share one type model.",
+                    "Common Language Specification (CLS) -- the subset of the CTS that all .NET languages agree to support, enabling cross-language use.",
+                    "Assemblies -- the deployment unit (.exe/.dll) containing IL, metadata and a manifest.",
+                    "Microsoft Intermediate Language (MSIL/CIL) -- the language-neutral instruction set all .NET compilers target.",
                   ],
                 },
               ],
@@ -61,7 +61,7 @@ var BIT_PAPER = {
                   type: "list",
                   items: [
                     "CTS defines all data types and operations that the runtime supports; every .NET language maps its own types onto the CTS (e.g. C# int and VB Integer both become System.Int32).",
-                    "CLS is a smaller subset of the CTS — a set of rules that compilers and library authors follow so that components can be consumed from any other .NET language.",
+                    "CLS is a smaller subset of the CTS -- a set of rules that compilers and library authors follow so that components can be consumed from any other .NET language.",
                     "CTS is about type definition and cross-language compatibility of types; CLS is about a common, portable programming interface across languages.",
                     "Code that follows CLS rules is called CLS-compliant, e.g. using UInt32 only inside the assembly and exposing Int32 in public members.",
                   ],
@@ -129,7 +129,7 @@ class Hello
                 {
                   type: "list",
                   items: [
-                    "Object-oriented — supports encapsulation, inheritance, polymorphism and abstraction.",
+                    "Object-oriented -- supports encapsulation, inheritance, polymorphism and abstraction.",
                     "Type-safe and memory-safe, with automatic garbage collection.",
                     "Component-oriented with rich built-in libraries and language constructs such as properties, events and attributes.",
                     "Cross-language interoperability through the CLR/CTS, plus support for LINQ, async programming and modern syntax.",
@@ -140,7 +140,7 @@ class Hello
           ],
           guide: [
             "Naming the CLR and the class library earns the first marks in (a).",
-            "A clear contrast in (b) (one type model vs a portable subset) is required — mere definitions without contrast lose marks.",
+            "A clear contrast in (b) (one type model vs a portable subset) is required -- mere definitions without contrast lose marks.",
             "In (d), the sequence source -> IL -> assembly -> JIT -> native must be present.",
             "Award full marks in (f) only for four distinct, explained features.",
           ],
@@ -151,7 +151,7 @@ class Hello
     /* ================================================================== */
     {
       id: "B",
-      title: "Section B — Answer ANY TWO",
+      title: "Section B -- Answer ANY TWO",
       intro:
         "Choose TWO questions from the following. Each question is worth 20 marks.",
       questions: [
@@ -247,7 +247,7 @@ Final (sorted) : 1  2  4  5  8`,
                   type: "list",
                   items: [
                     "Ordering records for display, e.g. sorting students by score or products by price.",
-                    "Improving search performance — binary search requires sorted data; also used in reporting, ranking and de-duplication.",
+                    "Improving search performance -- binary search requires sorted data; also used in reporting, ranking and de-duplication.",
                   ],
                 },
               ],
@@ -304,9 +304,9 @@ public class Square : Shape
                 {
                   type: "list",
                   items: [
-                    "Encapsulation — bundling data with the methods that act on it and restricting direct access (private fields, public members).",
-                    "Inheritance — deriving a new class from an existing one to reuse and extend behaviour (SavingsAccount inherits BankAccount).",
-                    "Polymorphism — allowing a single interface to represent different types; an abstract Shape reference calls the correct Area() at run time.",
+                    "Encapsulation -- bundling data with the methods that act on it and restricting direct access (private fields, public members).",
+                    "Inheritance -- deriving a new class from an existing one to reuse and extend behaviour (SavingsAccount inherits BankAccount).",
+                    "Polymorphism -- allowing a single interface to represent different types; an abstract Shape reference calls the correct Area() at run time.",
                   ],
                 },
               ],
@@ -416,11 +416,11 @@ class Car : Vehicle, IRefuelable
                 {
                   type: "list",
                   items: [
-                    "Generation 0 — newly created, short-lived objects; collected most frequently and cheapest to collect.",
-                    "Generation 1 — a buffer between short-lived and long-lived objects; objects that survive Gen 0 are promoted here.",
-                    "Generation 2 — long-lived objects (e.g. application-level caches); collected rarely and most expensive.",
-                    "Large Object Heap (LOH) — objects of 85,000 bytes or more are allocated separately.",
-                    "Finalisation — objects with finalizers are queued for cleanup; the finalizer thread runs them before memory is truly freed.",
+                    "Generation 0 -- newly created, short-lived objects; collected most frequently and cheapest to collect.",
+                    "Generation 1 -- a buffer between short-lived and long-lived objects; objects that survive Gen 0 are promoted here.",
+                    "Generation 2 -- long-lived objects (e.g. application-level caches); collected rarely and most expensive.",
+                    "Large Object Heap (LOH) -- objects of 85,000 bytes or more are allocated separately.",
+                    "Finalisation -- objects with finalizers are queued for cleanup; the finalizer thread runs them before memory is truly freed.",
                   ],
                 },
               ],
@@ -464,7 +464,7 @@ using (var logger = new FileLogger())
                 {
                   type: "list",
                   items: [
-                    "Boxing converts a value type into an object on the heap — this allocates memory and adds GC pressure.",
+                    "Boxing converts a value type into an object on the heap -- this allocates memory and adds GC pressure.",
                     "Unboxing extracts the value back out with an explicit cast; a failed cast throws InvalidCastException.",
                     "Boxing in tight loops is a common performance problem; use generic collections such as List<int> instead of non-generic ones like ArrayList to avoid it.",
                   ],
@@ -472,10 +472,10 @@ using (var logger = new FileLogger())
                 {
                   type: "code",
                   text: `int n = 42;
-object o = n;        // boxing   — heap allocation
-int m = (int)o;      // unboxing — explicit cast
+object o = n;        // boxing   -- heap allocation
+int m = (int)o;      // unboxing -- explicit cast
 
-// Prefer generics — no boxing:
+// Prefer generics -- no boxing:
 var list = new List<int>();
 list.Add(n);`,
                 },
@@ -508,12 +508,12 @@ list.Add(n);`,
                 {
                   type: "list",
                   items: [
-                    "Form — the window/container; property: Text (title bar caption).",
-                    "Label — displays read-only text; property: Text.",
-                    "TextBox — accepts keyboard input; property: Text.",
-                    "Button — raises a Click event; property: Enabled.",
-                    "ListBox — shows a list of selectable items; property: Items.",
-                    "ComboBox — drop-down selection; property: SelectedIndex.",
+                    "Form -- the window/container; property: Text (title bar caption).",
+                    "Label -- displays read-only text; property: Text.",
+                    "TextBox -- accepts keyboard input; property: Text.",
+                    "Button -- raises a Click event; property: Enabled.",
+                    "ListBox -- shows a list of selectable items; property: Items.",
+                    "ComboBox -- drop-down selection; property: SelectedIndex.",
                   ],
                 },
               ],
@@ -566,7 +566,7 @@ public class AddForm : Form
                 },
                 {
                   type: "note",
-                  text: "Using int.TryParse validates the input rather than crashing on non-numeric text — a good GUI practice.",
+                  text: "Using int.TryParse validates the input rather than crashing on non-numeric text -- a good GUI practice.",
                 },
               ],
             },
@@ -664,7 +664,7 @@ class Program
               answer: [
                 {
                   type: "p",
-                  text: "Because all .NET languages compile to IL and expose metadata, a class in a compiled assembly can be referenced from any language. For example, a VB.NET class library can be added as a reference in a C# project and its public types used directly — no wrappers are needed, provided the public members are CLS-compliant.",
+                  text: "Because all .NET languages compile to IL and expose metadata, a class in a compiled assembly can be referenced from any language. For example, a VB.NET class library can be added as a reference in a C# project and its public types used directly -- no wrappers are needed, provided the public members are CLS-compliant.",
                 },
                 {
                   type: "code",
@@ -701,7 +701,7 @@ var BIT_SOURCES = [
   },
   {
     label:
-      "Studocu — Application Programming II notes (Multimedia University of Kenya)",
+      "Studocu -- Application Programming II notes (Multimedia University of Kenya)",
     url: "https://www.studocu.com/row/document/multimedia-university-of-kenya/information-technology/application-programming-ii-notes/34216602",
   },
 ];

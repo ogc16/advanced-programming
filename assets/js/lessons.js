@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Application Programming II — Course content
+   Application Programming II -- Course content
    Reference language for code samples: Java
    ========================================================================== */
 
@@ -32,7 +32,7 @@ const LESSONS = [
       },
       {
         type: "p",
-        text: "A programming paradigm is a style or way of organising the logic of a program. Procedural programming organises code around procedures and data separately. Object-oriented programming (OOP) organises code around objects — self-contained units that bundle data together with the operations that act on that data.",
+        text: "A programming paradigm is a style or way of organising the logic of a program. Procedural programming organises code around procedures and data separately. Object-oriented programming (OOP) organises code around objects -- self-contained units that bundle data together with the operations that act on that data.",
       },
       {
         type: "p",
@@ -76,10 +76,10 @@ a.introduce();   // Hi, I am Amina in year 2`,
       {
         type: "list",
         items: [
-          "Encapsulation — bundling data and the methods that operate on it, and restricting direct access to internal state.",
-          "Inheritance — creating new classes that reuse and extend the behaviour of existing ones.",
-          "Polymorphism — allowing one interface to represent different underlying forms.",
-          "Abstraction — exposing essential features while hiding the complex details.",
+          "Encapsulation -- bundling data and the methods that operate on it, and restricting direct access to internal state.",
+          "Inheritance -- creating new classes that reuse and extend the behaviour of existing ones.",
+          "Polymorphism -- allowing one interface to represent different underlying forms.",
+          "Abstraction -- exposing essential features while hiding the complex details.",
         ],
       },
       {
@@ -93,10 +93,10 @@ a.introduce();   // Hi, I am Amina in year 2`,
       {
         type: "list",
         items: [
-          "Modularity — code is split into small, understandable units.",
-          "Reusability — well-designed classes can be reused across projects.",
-          "Maintainability — a change in one class has limited ripple effect.",
-          "Modelling — objects map naturally onto real-world entities.",
+          "Modularity -- code is split into small, understandable units.",
+          "Reusability -- well-designed classes can be reused across projects.",
+          "Maintainability -- a change in one class has limited ripple effect.",
+          "Modelling -- objects map naturally onto real-world entities.",
         ],
       },
       {
@@ -229,13 +229,13 @@ a.introduce();   // Hi, I am Amina in year 2`,
     private String owner;     // field
     private double balance;   // field
 
-    // Constructor — initialises a new object
+    // Constructor -- initialises a new object
     public BankAccount(String owner, double opening) {
         this.owner = owner;
         this.balance = opening;
     }
 
-    // Method — behaviour
+    // Method -- behaviour
     public void deposit(double amount) {
         if (amount > 0) {
             balance += amount;
@@ -289,10 +289,10 @@ System.out.println(c1.id + ", " + c2.id); // 1, 2`,
       {
         type: "list",
         items: [
-          "Declaration — a reference variable of the class type is declared.",
-          "Instantiation — `new` allocates memory and runs a constructor.",
-          "Usage — methods are called on the object through its reference.",
-          "Garbage collection — when no references remain, memory is reclaimed automatically.",
+          "Declaration -- a reference variable of the class type is declared.",
+          "Instantiation -- `new` allocates memory and runs a constructor.",
+          "Usage -- methods are called on the object through its reference.",
+          "Garbage collection -- when no references remain, memory is reclaimed automatically.",
         ],
       },
       {
@@ -307,7 +307,7 @@ System.out.println(c1.id + ", " + c2.id); // 1, 2`,
         options: ["public void Car()", "public Car()", "public static Car()", "Car init()"],
         answer: 1,
         explain:
-          "A constructor has the class name and no return type — not even void.",
+          "A constructor has the class name and no return type -- not even void.",
       },
       {
         q: "What does `this` refer to inside an instance method?",
@@ -423,7 +423,7 @@ System.out.println(c1.id + ", " + c2.id); // 1, 2`,
       { type: "h", text: "Why hide data?" },
       {
         type: "p",
-        text: "If any part of a program can freely change an object's fields, invariants — rules that must always hold — can be violated. Encapsulation protects state by making fields private and exposing controlled methods.",
+        text: "If any part of a program can freely change an object's fields, invariants -- rules that must always hold -- can be violated. Encapsulation protects state by making fields private and exposing controlled methods.",
       },
       {
         type: "code",
@@ -450,10 +450,10 @@ System.out.println(c1.id + ", " + c2.id); // 1, 2`,
       {
         type: "list",
         items: [
-          "private — visible only within the same class. Default choice for fields.",
-          "default (package-private) — visible to classes in the same package.",
-          "protected — visible to the same package and subclasses.",
-          "public — visible to everyone. Use for the class's intended API.",
+          "private -- visible only within the same class. Default choice for fields.",
+          "default (package-private) -- visible to classes in the same package.",
+          "protected -- visible to the same package and subclasses.",
+          "public -- visible to everyone. Use for the class's intended API.",
         ],
       },
       {
@@ -472,7 +472,7 @@ System.out.println(c1.id + ", " + c2.id); // 1, 2`,
       },
       {
         type: "p",
-        text: "Also be careful about returning internal mutable objects from a getter — callers could mutate the object without going through your validation.",
+        text: "Also be careful about returning internal mutable objects from a getter -- callers could mutate the object without going through your validation.",
       },
       { type: "h", text: "Immutable objects" },
       {
@@ -498,7 +498,7 @@ System.out.println(c1.id + ", " + c2.id); // 1, 2`,
       {
         type: "callout",
         variant: "tip",
-        text: "`Money.plus` returns a new object instead of mutating the current one — a hallmark of immutable design.",
+        text: "`Money.plus` returns a new object instead of mutating the current one -- a hallmark of immutable design.",
       },
     ],
     quiz: [
@@ -662,7 +662,7 @@ class Dog extends Animal {
       { type: "h", text: "Constructor chaining with `super`" },
       {
         type: "p",
-        text: "Constructors are not inherited. When a subclass constructor runs, it must eventually call a superclass constructor — explicitly with `super(...)` or implicitly with the no-argument one. The `super(...)` call must be the first statement.",
+        text: "Constructors are not inherited. When a subclass constructor runs, it must eventually call a superclass constructor -- explicitly with `super(...)` or implicitly with the no-argument one. The `super(...)` call must be the first statement.",
       },
       {
         type: "callout",
@@ -819,7 +819,7 @@ public String toString() {
         type: "p",
         text: "Polymorphism means the same method name can behave differently depending on the object that receives the call. Java supports two forms: compile-time (overloading) and runtime (overriding).",
       },
-      { type: "h", text: "Compile-time polymorphism — overloading" },
+      { type: "h", text: "Compile-time polymorphism -- overloading" },
       {
         type: "p",
         text: "Overloading means several methods in the same class share a name but differ in parameters. The compiler chooses the right one based on the arguments.",
@@ -832,7 +832,7 @@ public String toString() {
     void print(int a, int b) { System.out.println("two: " + a + "," + b); }
 }`,
       },
-      { type: "h", text: "Runtime polymorphism — overriding" },
+      { type: "h", text: "Runtime polymorphism -- overriding" },
       {
         type: "p",
         text: "When a subclass overrides a method, a call through a superclass reference is resolved at runtime based on the actual object type. This is dynamic dispatch, and it is the heart of flexible designs.",
@@ -906,7 +906,7 @@ if (a instanceof Dog d) {   // pattern matching
         ],
         answer: 1,
         explain:
-          "Overloading is determined by parameter number, type or order — not return type.",
+          "Overloading is determined by parameter number, type or order -- not return type.",
       },
       {
         q: "`Animal a = new Dog();` is an example of:",
@@ -1429,7 +1429,7 @@ ages.containsKey("Ben");   // false`,
 words.add("hello");
 String first = words.get(0);   // no cast needed
 
-List raw = new ArrayList();     // raw type — avoid
+List raw = new ArrayList();     // raw type -- avoid
 raw.add(42);                    // unsafe`,
       },
       {
@@ -1461,7 +1461,7 @@ raw.add(42);                    // unsafe`,
       },
       {
         type: "p",
-        text: "Iterate with the enhanced for loop, and never modify a collection structurally while iterating it — use an Iterator's `remove()` instead.",
+        text: "Iterate with the enhanced for loop, and never modify a collection structurally while iterating it -- use an Iterator's `remove()` instead.",
       },
       {
         type: "code",
@@ -1558,7 +1558,7 @@ while (it.hasNext()) {
           "TreeSet maintains elements in sorted order (O(log n) operations).",
       },
       {
-        q: "`List<String> list = new ArrayList<>();` — what does the empty `<>` mean?",
+        q: "`List<String> list = new ArrayList<>();` -- what does the empty `<>` mean?",
         options: [
           "The list is empty",
           "The element type is inferred from the variable declaration",
@@ -1615,7 +1615,7 @@ Files.writeString(path, "Hello, file!\\nSecond line.");
 String content = Files.readString(path);
 System.out.println(content);
 
-// Read line by line — memory friendly
+// Read line by line -- memory friendly
 for (String line : Files.readAllLines(path)) {
     System.out.println(line);
 }`,
@@ -1799,7 +1799,7 @@ try (ObjectOutputStream out =
       { type: "h", text: "Why concurrency?" },
       {
         type: "p",
-        text: "A thread is an independent path of execution within a program. Multithreading lets a program do several things at once — keep a UI responsive, overlap I/O waits, or use multiple CPU cores for computation.",
+        text: "A thread is an independent path of execution within a program. Multithreading lets a program do several things at once -- keep a UI responsive, overlap I/O waits, or use multiple CPU cores for computation.",
       },
       {
         type: "code",
@@ -1828,10 +1828,10 @@ t.start();   // begins execution on a new thread`,
       {
         type: "list",
         items: [
-          "New — created but not started.",
-          "Runnable — ready to run or currently running.",
-          "Blocked/Waiting — paused, e.g. waiting for a lock or I/O.",
-          "Terminated — run() has completed.",
+          "New -- created but not started.",
+          "Runnable -- ready to run or currently running.",
+          "Blocked/Waiting -- paused, e.g. waiting for a lock or I/O.",
+          "Terminated -- run() has completed.",
         ],
       },
       { type: "h", text: "Race conditions and synchronization" },
@@ -1856,7 +1856,7 @@ t.start();   // begins execution on a new thread`,
       },
       {
         type: "callout",
-        text: "The increment `count++` is not atomic — it reads, adds and writes. Without synchronization, two threads can interleave and lose an update.",
+        text: "The increment `count++` is not atomic -- it reads, adds and writes. Without synchronization, two threads can interleave and lose an update.",
       },
       { type: "h", text: "Executors and thread pools" },
       {
@@ -1976,7 +1976,7 @@ pool.shutdown();                    // release the threads`,
         q: "Why can `count++` be unsafe in multithreaded code?",
         options: [
           "It is too slow",
-          "It is not atomic — read, add and write can interleave",
+          "It is not atomic -- read, add and write can interleave",
           "It uses too much memory",
           "It works only with static fields",
         ],

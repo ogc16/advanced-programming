@@ -63,7 +63,7 @@
     EXAM_PAPER.sections.forEach(function (sec) {
       sec.questions.forEach(function (q) {
         var tr = el("tr");
-        tr.append(el("td", null, q.n + " — " + q.title));
+        tr.append(el("td", null, q.n + " -- " + q.title));
         tr.append(el("td", null, q.marks + " marks"));
         tbody.append(tr);
       });
