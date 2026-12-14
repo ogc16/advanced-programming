@@ -1,6 +1,6 @@
-﻿# Application Programming II
+﻿# Application Programming
 
-A static, browser-based study site for Application Programming II. It includes a guided course with lessons and practice questions, plus C# interview prep and exam-style revision pages.
+A static, browser-based study site for Application Programming. It includes a guided course with lessons and practice questions, plus C# interview prep and exam-style revision pages.
 
 ## What’s inside
 
@@ -14,6 +14,7 @@ A static, browser-based study site for Application Programming II. It includes a
 - For educational purposes only.
 - Not official course material.
 - Content may contain errors. If you spot one, please report it in Discussions.
+- Refer to official sources (e.g., Microsoft C# documentation and release notes) for authoritative information.
 
 ## License
 

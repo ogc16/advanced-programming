@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Application Programming II -- app logic
+   Application Programming -- app logic
    Hash routing, lesson rendering, quiz engine, progress tracking
    ========================================================================== */
 

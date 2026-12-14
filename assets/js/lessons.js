@@ -1,10 +1,10 @@
 /* ==========================================================================
-   Application Programming II -- Course content
+   Application Programming -- Course content
    Reference language for code samples: Java
    ========================================================================== */
 
 const COURSE = {
-  title: "Application Programming II",
+  title: "Application Programming",
   tagline:
     "A structured, self-paced course on object-oriented and applied programming. Ten lessons, each ending with a 10-question check for understanding.",
   code: "Java",
@@ -36,7 +36,7 @@ const LESSONS = [
       },
       {
         type: "p",
-        text: "Application Programming II builds on the fundamentals you already know (variables, control flow, methods, arrays) and introduces the tools that let large programs stay organised: classes, inheritance, polymorphism, exceptions, collections and concurrency.",
+        text: "Application Programming builds on the fundamentals you already know (variables, control flow, methods, arrays) and introduces the tools that let large programs stay organised: classes, inheritance, polymorphism, exceptions, collections and concurrency.",
       },
       {
         type: "h",

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Study Guide - Application Programming II - model answer guide
+   Study Guide - Application Programming - model answer guide
    Reconstructed from the paper's described topic scope. See DISCLAIMER in
    study.html. Blocks: {type:'p'|'list'|'code'|'note'|'key'}
    ========================================================================== */
@@ -7,7 +7,7 @@
 var BIT_PAPER = {
   meta: {
     code: "Study Guide",
-    title: "Application Programming II",
+    title: "Application Programming",
     session: "",
     instructions: [
       "Answer ONE compulsory question and ANY TWO of the other questions.",
@@ -696,12 +696,12 @@ int result = maths.Add(3, 4);   // 7`,
 var BIT_SOURCES = [
   {
     label:
-      "Scribd - Application Programming II (past paper reference)",
+      "Scribd - Application Programming (past paper reference)",
     url: "https://www.scribd.com/document/1075612242/BIT-2323-Application-Programming-II-Year-III-Semester-II-2019",
   },
   {
     label:
-      "Studocu -- Application Programming II notes (Multimedia University of Kenya)",
+      "Studocu -- Application Programming notes (Multimedia University of Kenya)",
     url: "https://www.studocu.com/row/document/multimedia-university-of-kenya/information-technology/application-programming-ii-notes/34216602",
   },
 ];
